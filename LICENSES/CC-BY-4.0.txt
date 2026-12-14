@@ -1,0 +1,10 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The derived datasets in data/ are licensed under Creative Commons Attribution
+4.0 International. Retain the attribution in LICENSE_STATUS.md and data/README.md.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
+Official plain-text legal code: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+This notice incorporates the linked license terms by reference.

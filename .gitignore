@@ -1,0 +1,7 @@
+outputs/
+.Rhistory
+.RData
+.Rproj.user/
+R_library/
+data/*
+!data/README.md

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.R text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.rds binary
+*.png binary
+*.jpg binary
+*.gz binary
+*.jpeg binary
