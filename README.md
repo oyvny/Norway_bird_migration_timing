@@ -6,7 +6,7 @@ The study covers southwestern (`nobml`), south-central (`nohgb`), and southeaste
 
 ## Download the data
 
-**The code requires a separate download from the manuscript data repository on Zenodo.** The data are not included in this code repository. 
+**The code requires a separate download from the manuscript data repository https://zenodo.org/records/25011125 on Zenodo.** The data are not included in this code repository. 
 
 Download the processed data archive and extract its contents directly into `data/`, alongside `data/README.md`. Avoid an extra nested folder. The following files are required:
 
